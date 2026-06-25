@@ -1,0 +1,517 @@
+/* Fontes do Google */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body, input, button, .form-label, .form-control, .btn-custom, .btn-custom-login, .profile-header h2, .profile-info p, .profile-actions .btn, .obra-capa, .nav-item .btn-custom-login, .nav-item .btn-custom {
+    font-family: 'Poppins', 'Inter', 'Courier Prime', sans-serif;
+}
+
+.custom-card, .form-group {
+    font-family: 'Poppins', 'Inter', 'Courier Prime', sans-serif;
+}
+
+.form-control:focus {
+    font-family: 'Poppins', 'Inter', 'Courier Prime', sans-serif;
+}
+
+/* Ajustes para dispositivos menores */
+@media (max-width: 768px) {
+    .nav-item .btn-custom-login, .nav-item .btn-custom {
+        font-family: 'Poppins', 'Inter', 'Courier Prime', sans-serif;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-item .btn-custom-login, .nav-item .btn-custom {
+        font-family: 'Poppins', 'Inter', 'Courier Prime', sans-serif;
+    }
+}
+
+@media (max-width: 768px) {
+    .obra-detalhes h1 {
+        font-size: 1.5rem;
+    }
+    .opiniao-form h2 {
+        font-size: 1.25rem;
+    }
+    .profile-info-box {
+        padding: 15px;
+    }
+}
+
+/* Gradiente de fundo */
+body {
+    min-height: 100vh; /* Define a altura mínima para cobrir toda a tela */
+    display: flex; /* Define o layout do body como flexível */
+    flex-direction: column; /* Organiza os elementos em coluna (header, conteúdo, footer) */
+    background: linear-gradient(135deg, #DBD2C9 65%, #6F7666 100%);
+    margin: 0; /* Remove qualquer margem padrão */
+}
+
+#conteudo {
+    flex: 1; /* Faz o conteúdo crescer e empurrar o footer para baixo */
+}
+
+/* Estilo para o formulário */
+.custom-card {
+    background-color: #FFF3DE;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border: none;
+    border-radius: 80px;
+    padding: 2rem;
+    margin-top: 7rem;
+    margin-bottom: 5rem; /* Adiciona espaço abaixo do card */
+}
+
+/* Estilo dos inputs e labels */
+.form-label {
+    font-weight: bold;
+    color: #6F7666;
+    text-align: center; /* Centraliza os labels */
+    display: block;
+}
+.form-control {
+    background-color: #f9f4e9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease;
+}
+.form-control:focus {
+    border-color: #6F7666;
+    box-shadow: 0 0 5px rgba(111, 118, 102, 0.3);
+}
+
+/* Botão de submit */
+.btn-custom {
+    background-color: #B1313F;
+    color: #FFF;
+    border-radius: 5px;
+    padding: 0.5rem 1.5rem;
+    font-weight: bold;
+}
+.btn-custom:hover {
+    background-color: #86242e;
+}
+
+.btn-custom-login {
+    background-color: #868686;
+    color: #FFF;
+    border-radius: 5px;
+    padding: 0.5rem 1.5rem;
+    font-weight: bold;
+}
+.btn-custom-login:hover {
+    background-color: #5f5f5f;
+}
+
+/* Centraliza os campos do formulário */
+.form-group {
+    text-align: center; /* Centraliza todos os campos */
+}
+
+/* Rodapé ajustado */
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: auto; /* Permite que o footer fique no final do conteúdo */
+}
+
+/* Estilo do selo de imagem */
+.seal-container {
+    position: relative; /* Permite o posicionamento absoluto dentro do container */
+    text-align: center;
+    margin-bottom: 20px; /* Ajuste a distância entre o selo e o formulário */
+}
+
+.seal-image {
+    position: absolute; /* Coloca a imagem fora do fluxo normal do layout */
+    top: -50px; /* Ajusta a posição para ficar acima do formulário */
+    left: 50%; /* Centraliza a imagem horizontalmente */
+    transform: translateX(-50%); /* Garante que a imagem esteja exatamente no centro */
+    width: 100px; /* Ajuste o tamanho conforme necessário */
+    height: 100px; /* Ajuste a altura para manter a proporção */
+    border-radius: 50%; /* Deixa a imagem redonda */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para dar destaque */
+    object-fit: cover; /* Garante que a imagem cubra toda a área do selo */
+    z-index: 10; /* Coloca a imagem acima do restante do conteúdo */
+    margin-top: 7rem;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.profile-card {
+    width: 400px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+}
+
+.profile-header h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.profile-photo {
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+.profile-info p {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #555;
+}
+
+.profile-actions .btn {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #b21f2d;
+}
+
+.obra-capa {
+    width: 100%; /* Largura ajusta ao tamanho do contêiner */
+    max-width: 500px; /* Limita a largura máxima */
+    height: auto; /* Altura ajusta proporcionalmente */
+    object-fit: cover; /* Ajusta o conteúdo sem distorção */
+    display: block; /* Garante que funcione bem em layouts */
+    margin: 0; /* Centraliza a imagem */
+    border-radius: 25px; /* Bordas arredondadas */
+}
+
+@media (max-width: 768px) {
+    .obra-capa {
+        max-width: 90%; /* Ocupa 90% da largura da tela menor */
+    }
+}
+
+@media (max-width: 480px) {
+    .obra-capa {
+        max-width: 100%; /* Ocupa toda a largura da tela */
+    }
+}
+
+/* Estilo padrão */
+.nav-item .btn-custom-login,
+.nav-item .btn-custom {
+    padding: 10px 20px; /* Tamanho padrão */
+    font-size: 16px; /* Texto padrão */
+    border-radius: 5px; /* Bordas arredondadas */
+    text-align: center; /* Centraliza o texto */
+    display: inline-block; /* Mantém o tamanho do botão */
+    width: auto; /* Evita esticar */
+    margin: 0 5px; /* Espaçamento lateral */
+}
+
+/* Estilo para dispositivos menores */
+@media (max-width: 768px) {
+    .nav-item .btn-custom-login,
+    .nav-item .btn-custom {
+        padding: 8px 12px; /* Botões menores */
+        font-size: 14px; /* Texto menor */
+        margin: 5px 2px; /* Reduz o espaço entre os botões */
+        display: inline-block; /* Garante que fiquem alinhados corretamente */
+        width: auto; /* Evita esticar */
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-item .btn-custom-login,
+    .nav-item .btn-custom {
+        padding: 6px 10px; /* Botões compactos */
+        font-size: 12px; /* Texto menor ainda */
+        margin: 5px 2px; /* Espaço mínimo */
+        width: auto; /* Mantém os botões no tamanho natural */
+    }
+}
+
+.card_obra {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-top: 20px; 
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px; 
+    overflow: hidden;
+    background-color: #fcfaf9;
+    transition: transform 0.3s ease; /* Adiciona a suavidade da animação */
+}
+
+.card_obra:hover {
+    transform: scale(1.15); /* Anima o card ao passar o mouse */
+}
+
+.card_obra a {
+    text-decoration: none;
+    color: #B1313F; /* Altera a cor do texto */
+}
+
+.card_obra a:hover {
+    color: #86242e; /* Altera a cor do texto quando o link é ativado */
+}
+
+.card_obra img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 25px;
+}
+
+
+.profile-info-box {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+}
+.profile-info-box p {
+    margin: 0;
+}
+
+.pagination1 {
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    margin-top: 20px; /* Espaçamento superior para a área de paginação */
+}
+
+.pagination .page-item {
+    margin: 0 5px;
+}
+
+
+.pagination .page-link {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    color: #6f726c;
+    background-color: #FFF3DE;
+    border: 1px solid #ddd;
+    text-decoration: none;
+}
+
+.pagination .page-link:hover {
+    background-color: #767666;
+    color: #FFF;
+}
+
+.pagination .active .page-link {
+    background-color: #B1313F;
+    border-color: #B1313F;
+    color: #FFF;
+}
+
+.pagination .page-item:first-child .page-link {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.pagination .page-item:last-child .page-link {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+/* Estilo para o foco com borda suave e esmaecendo */
+.page-link {
+    transition: box-shadow 0.3s ease; /* Suaviza a transição do box-shadow */
+}
+
+/* Estilo para o foco com borda suave */
+.page-link:focus {
+    box-shadow: 0 0 0 0.2rem #1D2D44; /* Azul suave com transparência */
+}
+
+
+
+.custom-navbar {
+    background-color: #1D2D44   ; /* Azul padrão */
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #fff; /* Cor do texto em branco */
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #e0e0e0; /* Cor do texto ao passar o mouse */
+}
+
+.btn-dark-gray {
+    background-color: #575757; /* Um tom de cinza mais escuro */
+    color: white;
+    border: none;
+}
+
+.btn-dark-gray:hover {
+    background-color: #494949; /* Escurece um pouco mais ao passar o mouse */
+}
+
+/* Estilos principais */
+.container1 {
+    width: 50%; /* Faz o container ocupar toda a largura da tela */
+    max-width: 1200px; /* Limita o tamanho máximo para 1200px, se desejar um limite */
+    margin: auto; /* Centraliza o container */
+    background-color: #FFF3DE; /* Fundo escuro */
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* Título da obra */
+.obra-titulo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #cdd6f4; /* Cor clara para título */
+}
+
+/* Imagem da obra */
+.obra-capa {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Formulário de comentários */
+.opiniao-form h2 {
+    font-size: 1.8rem;
+    color: #1D2D44;
+    margin-bottom: 15px;
+}
+
+.opiniao-form textarea {
+    background-color:  #ffffff;
+    color: #cdd6f4;
+    border: 1px solid #3b3b5c;
+    border-radius: 4px;
+}
+
+.btn-primary {
+    background-color: #1E2D44;
+    border: none;
+    color: #1e1e2e;
+    font-weight: bold;
+    color: #FFF;
+}
+
+/* Estilos dos comentários */
+.custom-card1 {
+    background-color:  #1D2D44;
+    padding: 20px;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+.profile-info-box {
+    background-color:  #1D2D44;
+    border: 1px solid #3b3b5c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.profile-info-box p {
+    margin-bottom: 10px;
+}
+
+.profile-info-box small {
+    font-size: 0.8rem;
+    color: #8aadf4;
+}
+
+.profile-info-box .btn {
+    margin: 5px;
+}
+
+/* Botões de ação (editar, excluir) */
+.btn-sm {
+    font-size: 0.8rem;
+}
+
+/* Separação do formulário de opinião da imagem */
+.opiniao-form {
+    margin-top: 40px;
+}
+
+/* Aumentando o espaçamento dos comentários */
+.profile-info-box {
+    margin-bottom: 30px;
+}
+
+.opiniao {
+    color: #1D2D44;
+    text-align: left;
+    display: block; /* Garante que o elemento ocupe toda a largura do contêiner */
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.4em 0.7em;
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 0.5rem;
+}
+
+.badge-success {
+    background-color: #28a745 !important; /* Verde para aprovado */
+    color: #fff;
+}
+
+.badge-danger {
+    background-color: #dc3545 !important; /* Vermelho para negado */
+    color: #fff;
+}
+
+.badge-secondary {
+    background-color: #6c757d !important; /* Cinza para outros */
+    color: #fff;
+}
+
+.branco{
+    color: #F1F1F1;
+}
